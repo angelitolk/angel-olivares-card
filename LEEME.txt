@@ -1,0 +1,19 @@
+TARJETA DIGITAL DE ÁNGEL OLIVARES CANORA
+
+Archivos:
+- index.html: tarjeta digital responsive.
+- logo-dorado.png: logotipo en dorado.
+- linkedin-qr.png: QR real al perfil de LinkedIn.
+- manifest.webmanifest y sw.js: soporte PWA.
+
+IMPORTANTE PARA IPHONE:
+Para instalarla como app desde Safari, la web debe estar publicada en una dirección HTTPS.
+Una vez publicada:
+1. Abre la dirección en Safari en tu iPhone.
+2. Pulsa Compartir.
+3. Elige «Añadir a pantalla de inicio».
+4. Activa «Abrir como app web» si aparece.
+5. Pulsa Añadir.
+
+Esto crea un acceso instalable en la pantalla de inicio, NO un pase nativo de Apple Wallet.
+No requiere cuenta Apple Developer ni pagos para usar los archivos. El alojamiento puede hacerse con un servicio gratuito.

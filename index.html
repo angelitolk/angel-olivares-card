@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#050505">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black">
+  <meta name="apple-mobile-web-app-title" content="Ángel Olivares">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+  <title>Ángel Olivares Canora · Tarjeta digital</title>
+  <style>
+    :root { color-scheme: dark; --gold:#c9a45e; --ink:#050505; --white:#f7f7f5; }
+    * { box-sizing:border-box; }
+    html,body { margin:0; min-height:100%; background:var(--ink); color:var(--white);
+      font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif; }
+    body { min-height:100svh; display:flex; justify-content:center; align-items:center;
+      padding:max(18px,env(safe-area-inset-top)) 16px max(18px,env(safe-area-inset-bottom)); }
+    main { width:min(100%,430px); min-height:min(850px,calc(100svh - 36px)); display:flex;
+      flex-direction:column; align-items:center; text-align:center; padding:34px 22px 26px;
+      border:1px solid #8e713d; border-radius:24px; background:#050505;
+      box-shadow:0 18px 60px rgba(0,0,0,.55); }
+    .logo { width:82px; height:82px; object-fit:contain; margin:4px auto 28px; }
+    h1 { margin:0; color:var(--white); font-size:clamp(25px,6.6vw,34px); line-height:1.16;
+      font-weight:650; letter-spacing:-.8px; }
+    .rule { width:82%; height:1px; background:linear-gradient(90deg,transparent,var(--gold),transparent);
+      margin:25px 0 25px; }
+    .details { width:100%; display:grid; gap:17px; margin-bottom:26px; }
+    .detail { display:flex; align-items:center; justify-content:center; gap:12px;
+      color:var(--white); font-size:clamp(14px,3.8vw,17px); text-decoration:none; overflow-wrap:anywhere; }
+    .detail svg { flex:0 0 21px; width:21px; height:21px; stroke:var(--gold); fill:none;
+      stroke-width:1.8; }
+    .qr-frame { margin-top:auto; width:min(66vw,230px); padding:10px; background:#fff;
+      border:2px solid var(--gold); border-radius:18px; }
+    .qr-frame img { display:block; width:100%; height:auto; image-rendering:pixelated; }
+    .actions { display:flex; gap:10px; width:100%; margin-top:22px; }
+    .actions a { flex:1; padding:13px 8px; border:1px solid #9a7a43; border-radius:12px;
+      color:var(--white); text-decoration:none; font-size:13px; font-weight:600; }
+    .actions a:active { background:#211a0d; }
+    @media (max-height:700px) {
+      main { min-height:0; padding-top:20px; }
+      .logo { width:58px; height:58px; margin-bottom:16px; }
+      .rule { margin:16px 0; }
+      .details { gap:12px; margin-bottom:16px; }
+      .qr-frame { width:min(48vw,170px); }
+      .actions { margin-top:14px; }
+    }
+  </style>
+</head>
+<body>
+  <main aria-label="Tarjeta digital de Ángel Olivares Canora">
+    <img class="logo" src="logo-dorado.png" alt="Logotipo de Ángel Olivares Canora">
+    <h1>Ángel Olivares Canora</h1>
+    <div class="rule" aria-hidden="true"></div>
+    <div class="details">
+      <a class="detail" href="tel:+34682289670" aria-label="Llamar al +34 682 28 96 70">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3.5 8.2 3l2 4.5-2 1.8c1.2 2.5 3 4.3 5.5 5.5l1.8-2 4.5 2-.5 3.2c-.2 1.2-1.3 2-2.5 1.8C9.7 18.5 5.5 14.3 4.2 7c-.2-1.2.6-2.3 1.8-2.5Z"/></svg>
+        <span>+34 682 28 96 70</span>
+      </a>
+      <a class="detail" href="mailto:angelolivarescan@gmail.com" aria-label="Enviar correo a angelolivarescan@gmail.com">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m4 7 8 6 8-6"/></svg>
+        <span>angelolivarescan@gmail.com</span>
+      </a>
+    </div>
+    <div class="qr-frame">
+      <img src="linkedin-qr.png" alt="Código QR que abre el perfil de LinkedIn">
+    </div>
+    <nav class="actions" aria-label="Acciones de contacto">
+      <a href="tel:+34682289670">Llamar</a>
+      <a href="mailto:angelolivarescan@gmail.com">Email</a>
+      <a href="https://www.linkedin.com/in/angel-olivares-canora" target="_blank" rel="noopener">LinkedIn</a>
+    </nav>
+  </main>
+  <script>
+    if ("serviceWorker" in navigator && location.protocol === "https:") {
+      window.addEventListener("load", () => navigator.serviceWorker.register("./sw.js").catch(()=>{}));
+    }
+  </script>
+</body>
+</html>
